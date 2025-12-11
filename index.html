@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBMC Student Enrollment Form</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+    <style>
+       
+        .hero-section {
+            background: url('school-bg.jpg') center/cover no-repeat;
+            height: 320px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            flex-direction: column;
+            color:#2c2c54;;
+            text-shadow: 1px 1px 3px black;
+        }
+
+        
+        .form-container {
+            background: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(8px);
+            border-radius: 10px;
+            padding: 30px;
+            max-width: 950px;
+            margin: auto;
+            margin-top: -60px;
+            box-shadow: 0 4px 25px rgba(0,0,0,0.2);
+        }
+
+        
+        .search-box {
+            background: white;
+            width: 200px;
+        }
+        .search-btn {
+            background: #5a84be;
+            color: white;
+        }
+
+        footer {
+            background: #0d2240;
+            color: white;
+            text-align: center;
+            padding: 12px;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+
+
+        
+       
+    </style>
+</head>
+
+<body>
+
+
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark py-3">
+    <div class="container-fluid">
+        <a class="navbar-brand d-flex align-items-center" href="#">
+            <img src="logo.png" alt="logo" height="45" class="me-2">
+            Enroll Now
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarMain">
+            <ul class="navbar-nav me-auto ms-3">
+                <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="#">About</a></li>
+            </ul>
+
+            <form class="d-flex">
+                <input class="form-control me-2 search-box" type="text" placeholder="Search">
+                <button class="btn search-btn">Search</button>
+            </form>
+        </div>
+    </div>
+</nav>
+
+
+<div class="hero-section">
+    <h2 class="mt-3">OBMC Student Enrollment Form</h2>
+    <p>Fill out the form below to enroll for the upcoming school year.</p>
+</div>
+
+<div class="form-container">
+
+    <h4>Student Information</h4>
+    <div class="row g-3 mt-1">
+        <div class="col-md-6">
+            <label class="form-label">First Name</label>
+            <input type="text" class="form-control" placeholder="John">
+        </div>
+        <div class="col-md-6">
+            <label class="form-label">Last Name</label>
+            <input type="text" class="form-control" placeholder="Doe">
+        </div>
+
+
+        <div class="col-md-4">
+            <label class="form-label">Birth Date</label>
+            <input type="date" class="form-control">
+        </div>
+
+<div class="col-md-4">
+    <label class="form-label">Gender</label>
+          <select class="form-control">
+            <option selected disabled>Select Campus</option>
+            <option>Las Piñas</option>
+            <option>Greenhills</option>
+            <option>Angeles</option>
+            <option>Santa Ana</option>
+            <option>Fairview</option>
+          </select>
+        </div>
+
+        <div class="col-md-4">
+            <label class="form-label">Gender</label>
+            <select class="form-select">
+                <option selected>Select...</option>
+                <option>Male</option>
+                <option>Female</option>
+            </select>
+        </div>
+
+        <div class="col-md-4">
+            <label class="form-label">Grade Level</label>
+            <select class="form-select">
+                <option selected>Select...</option>
+                <option>Casa (Pre-K / Kindergarten, Ages 3-5)</option>
+            <option>Primary (Grades 1-3)</option>
+            <option>Intermediate (Grades 4-6)</option>
+            <option>Junior High (Grades 7-10)</option>
+            <option>Senior High (Grades 11-12)</option>
+            </select>
+        </div>
+    </div>
+
+    <hr class="mt-4">
+
+    <h4>Students Contact Details </h4>
+    <div class="row g-3 mt-1">
+        <div class="col-12">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-control" placeholder="lastname.ii @obmontessori.edu.ph">
+        </div>
+        <div class="col-12">
+            <label class="form-label">Contact Number</label>
+            <input type="text" class="form-control" placeholder="0912-345-6789">
+        </div>
+    </div>
+<hr class="mt-4">
+
+    <h4>Parents Information</h4>
+    <div class="row g-3 mt-1">
+        <div class="col-md-6">
+            <label class="form-label"> Mothers First Name</label>
+            <input type="text" class="form-control" placeholder="Firstname">
+        </div>
+        <div class="col-md-6">
+            <label class="form-label"> Mothers Last Name</label>
+            <input type="text" class="form-control" placeholder=" Lastname ">
+        </div>
+
+        <div class="col-md-6">
+            <label class="form-label">Fathers First Name</label>
+            <input type="text" class="form-control" placeholder="Firstname">
+        </div>
+        <div class="col-md-6">
+            <label class="form-label">Fathers Last Name</label>
+            <input type="text" class="form-control" placeholder=" Lastname ">
+        </div>
+
+        <h4> Contact Details </h4>
+    <div class="row g-3 mt-1">
+        <div class="col-12">
+            <label class="form-label">Email Address</label>
+            <input type="email" class="form-control" placeholder="Parent@Gmail.com">
+        </div>
+        <div class="col-12">
+            <label class="form-label">Contact Number</label>
+            <input type="text" class="form-control" placeholder="0912-345-6789">
+        </div>
+    </div>
+
+    <hr class="mt-4">
+
+    <h4>Other Information</h4>
+    <div class="mt-1">
+        <label class="form-label">Mode of Learning</label><br>
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="mode">
+            <label class="form-check-label">Online</label>
+        </div>
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="mode">
+            <label class="form-check-label">Face-to-Face</label>
+        </div>
+        <div class="form-check">
+            <input class="form-check-input" type="radio" name="mode">
+            <label class="form-check-label">Hybrid</label>
+        </div>
+        
+
+        <div class="form-check mt-3">
+            <input class="form-check-input" type="checkbox">
+            <label class="form-check-label">I confirm that the information provided is true and complete.</label>
+        </div>
+    </div>
+
+    <div class="text-center mt-4">
+        <button class="btn btn-primary px-4 py-2">Submit Enrollment</button>
+    </div>
+</div>
+
+
+<footer>
+    © 2025 Student Enrollment System | Your Name • Section
+</footer>
+
+</body>
+</html>
